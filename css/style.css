@@ -174,34 +174,40 @@ p {
   opacity: 0.35;
 }
 
-.cube--1 {
+.parallax-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.parallax-layer:nth-child(1) {
   top: 15%;
   left: 8%;
   animation: float 8s ease-in-out infinite;
 }
 
-.cube--2 {
+.parallax-layer:nth-child(2) {
   top: 25%;
   right: 12%;
   animation: float 11s ease-in-out infinite;
   width: 18px;
 }
 
-.cube--3 {
+.parallax-layer:nth-child(3) {
   top: 45%;
   left: 75%;
   animation: float 9s ease-in-out infinite;
   width: 38px;
 }
 
-.cube--4 {
+.parallax-layer:nth-child(4) {
   bottom: 22%;
   left: 18%;
   animation: float 13s ease-in-out infinite;
   width: 22px;
 }
 
-.cube--5 {
+.parallax-layer:nth-child(5) {
   bottom: 35%;
   right: 22%;
   animation: float 10s ease-in-out infinite;
@@ -262,7 +268,6 @@ html {
 .hero {
   position: relative;
   display: grid;
-  place-items: center;
   min-height: 100vh;
   align-items: center;
   min-height: 100vh;
@@ -271,8 +276,10 @@ html {
 
 .hero__content {
   display: grid;
+  position: relative;
+  z-index: 10;
   gap: 1.5rem;
-  max-width: 600px;
+  max-width: 520px;
   padding-top: 7rem;
   padding-bottom: 18rem;
 }
@@ -282,6 +289,8 @@ html {
   inset: 0;
   overflow: hidden;
   z-index: -2;
+  transform-style: preserve-3d;
+  will-change: transform;
 }
 
 .hero__background {
@@ -299,7 +308,7 @@ html {
   background-image: url("../assets/images/skyline.png");
   background-position: center bottom;
   background-repeat: no-repeat;
-  background-size: cover;
+  background-size: contain;
   opacity: 0.85;
 }
 
