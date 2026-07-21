@@ -1,0 +1,24 @@
+@use "../abstracts/variables" as *;
+
+.nav {
+    display: none;
+}
+
+.nav__list {
+    display: grid;
+    gap: 2rem;
+}
+
+@media (min-width:768px){
+    .nav{
+        display:grid;
+        grid-template-columns:1fr auto;
+        align-items:center;
+    }
+
+    .nav__list{
+        grid-auto-flow:column;
+        justify-content:center;
+    }
+
+}

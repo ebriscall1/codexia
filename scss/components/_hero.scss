@@ -1,0 +1,102 @@
+@use "../abstracts/variables" as *;
+
+.hero{
+    position: relative;
+    display:grid;
+    min-height:100vh;
+    align-items: center;
+    min-height: 100vh;
+    overflow: hidden;
+}
+
+.hero__content{
+    display:grid;
+    position: relative;
+    z-index: 10;
+    gap:1.5rem;
+    max-width: 520px;
+    padding-top:7rem;
+    padding-bottom:18rem;
+}
+
+.hero__scene {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    z-index: -2;
+    transform-style: preserve-3d;
+    will-change: transform;
+}
+
+.hero__background {
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    background: radial-gradient(circle at center, #16335b 0%,#08101d 65%,#040811 100%);
+}
+
+.hero__skyline {
+    position:absolute;
+    inset-inline:0;
+    bottom:0;
+    height:50%;
+    background-image:url("../assets/images/skyline.png");
+    background-position:center bottom;
+    background-repeat:no-repeat;
+    background-size:contain;
+    opacity:.85;
+}
+
+.hero__skyline::after{
+    content:"";
+    position:absolute;
+    left:50%;
+    bottom:5%;
+    width:350px;
+    aspect-ratio:1;
+    transform:translateX(-50%);
+    border-radius:50%;
+    background:
+    radial-gradient(circle, rgba(255,180,60,.95), rgba(255,120,20,.55),transparent 75%);
+    filter:blur(50px);
+}
+
+.hero__cubes{
+    position:absolute;
+    inset:0;
+    pointer-events:none;
+    overflow:hidden;
+}
+
+.hero__overlay {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(to bottom, rgba(8,16,29,.10), rgba(8,16,29,.35), rgba(8,16,29,.70), rgba(8,16,29,.95));
+}
+
+.hero__title {
+    display: grid;
+    gap: .5rem;
+    text-transform: uppercase;
+}
+
+.hero__title span {
+    color: $purple;
+}
+
+@media (min-width:768px){
+    .hero{
+        text-align:left;
+    }
+
+    .hero__content{
+        max-width:650px;
+        width:min(55%,650px);
+        padding-bottom:8rem;
+    }
+
+    .hero__skyline{
+        height:70%;
+    }
+}

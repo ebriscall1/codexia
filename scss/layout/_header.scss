@@ -1,0 +1,44 @@
+@use "../abstracts/variables" as *;
+
+.header{
+    position: absolute;
+    inset-inline: 0;
+    top: 0;
+    z-index: 100;
+    padding-block: 1.5rem;
+    display:grid;
+    grid-template-columns:1fr auto;
+}
+
+.header__wrapper{
+    display:grid;
+    grid-template-columns: 1fr auto;
+    align-items:center;
+}
+
+.logo {
+    display: inline-block;
+}
+
+.logo img {
+    width: 180px;
+    height: auto;
+}
+
+.nav-toggle {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 2rem;
+    cursor: pointer;
+}
+
+@media (min-width: 768px) {
+    .header {
+        grid-template-columns: auto 1fr;
+    }
+    .header__wrapper {
+        grid-template-columns: auto 1fr;
+        gap: 3rem;
+    }
+}

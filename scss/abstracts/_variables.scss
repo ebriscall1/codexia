@@ -1,0 +1,33 @@
+// =====================
+// Colors
+// =====================
+
+$bg-dark: #08101d;
+$bg-surface: #111b2f;
+
+$text: #edf2ff;
+$text-muted: #98a5bf;
+
+$cyan: #38d8ff;
+$orange: #ff8a32;
+$gold: #ffd54d;
+$purple: #b86cff;
+
+$border: rgba(255,255,255,.08);
+
+// =====================
+// Layout
+// =====================
+
+$container-width: 1200px;
+
+$section-spacing: clamp(4rem, 8vw, 8rem);
+
+$gap: clamp(1rem, 2vw, 2rem);
+
+$radius: 14px;
+
+// =====================
+// Animation
+
+$transition: 250ms ease;

@@ -1,0 +1,38 @@
+@keyframes float{
+
+    0%{
+        transform:
+        translateY(0)
+        rotate(25deg);
+    }
+
+    50%{
+        transform:
+        translateY(-14px)
+        rotate(35deg);
+    }
+
+    100%{
+        transform:
+        translateY(0)
+        rotate(25deg);
+    }
+}
+
+@keyframes scrollWheel{
+
+    0%{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+    70%{
+        opacity:0;
+        transform:translateY(10px);
+    }
+
+    100%{
+        opacity:0;
+        transform:translateY(0);
+    }
+}
