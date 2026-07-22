@@ -1,0 +1,35 @@
+.about {
+  padding-block: 6rem;
+  .container {
+    display: grid;
+    gap: 3rem;
+  }
+}
+
+.about__content {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.about__features {
+  display: grid;
+  gap: 1rem;
+  list-style: none;
+  padding: 0;
+}
+
+.about__features li {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+@media (min-width: 880px) {
+  .about {
+    .container {
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      gap: 5rem;
+    }
+  }
+}

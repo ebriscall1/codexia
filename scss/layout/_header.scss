@@ -1,44 +1,57 @@
 @use "../abstracts/variables" as *;
 
-.header{
-    position: absolute;
-    inset-inline: 0;
-    top: 0;
-    z-index: 100;
-    padding-block: 1.5rem;
-    display:grid;
-    grid-template-columns:1fr auto;
+.header {
+  position: absolute;
+  inset-inline: 0;
+  top: 0;
+  z-index: 100;
 }
 
-.header__wrapper{
-    display:grid;
-    grid-template-columns: 1fr auto;
-    align-items:center;
+.header__wrapper {
+  display: grid;
+  grid-template-columns: auto 50px;
+  align-items: center;
+}
+
+.header__nav {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: nowrap;
+}
+
+.header__nav a {
+  white-space: nowrap;
 }
 
 .logo {
-    display: inline-block;
+  display: inline-block;
 }
 
 .logo img {
-    width: 180px;
-    height: auto;
+  width: 180px;
+  height: auto;
 }
 
 .nav-toggle {
-    background: none;
-    border: none;
-    color: white;
-    font-size: 2rem;
-    cursor: pointer;
+  background: none;
+  border: none;
+  color: white;
+  font-size: 2rem;
+  cursor: pointer;
 }
 
-@media (min-width: 768px) {
-    .header {
-        grid-template-columns: auto 1fr;
-    }
-    .header__wrapper {
-        grid-template-columns: auto 1fr;
-        gap: 3rem;
-    }
+@media (min-width: 880px) {
+  .header__nav {
+    display: flex;
+  }
+  .nav-toggle {
+    display: none;
+  }
+  .header {
+    grid-template-columns: auto 1fr;
+  }
+  .header__wrapper {
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+  }
 }

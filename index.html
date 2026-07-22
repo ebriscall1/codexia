@@ -1,96 +1,122 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
     <title>Cubes of Codexia</title>
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css">
-</head>
-<body>
-
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
     <header class="header">
-        <div class="container">
-            <div class="header__wrapper">
-                <a href="#" class="logo">
-                    <img src="assets/icons/logo.svg " alt="Cubes of Codexia">
-                </a>
-                <button class="nav-toggle" aria-label="Open Navigation">
-                    &#9776;
-                </button>
-                <nav class="nav">
-                    <ul class="nav__list">
-                        <li><a href="#about">About</a></li>
-                        <li><a href="#gameplay">How To Play</a></li>
-                        <li><a href="#characters">Characters</a></li>
-                        <li><a href="#components">Components</a></li>
-                    </ul>
-                    <a href="#kickstarter" class="button button--primary">
-                        Coming to Kickstarter
-                    </a>
-                </nav>
-            </div>
+      <div class="container">
+        <div class="header__wrapper">
+          <a href="#" class="logo">
+            <img src="assets/icons/logo.svg " alt="Cubes of Codexia" />
+          </a>
+          <button class="nav-toggle" aria-label="Open Navigation">
+            &#9776;
+          </button>
+          <nav class="nav">
+            <ul class="nav__list">
+              <li><a href="#about">About</a></li>
+              <li><a href="#gameplay">How To Play</a></li>
+              <li><a href="#characters">Characters</a></li>
+              <li><a href="#components">Components</a></li>
+            </ul>
+            <a href="#kickstarter" class="button button--primary">
+              Coming to Kickstarter
+            </a>
+          </nav>
         </div>
+      </div>
     </header>
 
     <main>
-        <section class="hero">
-            <div class="hero__scene">
-                <div class="hero__background"></div>
-                <div class="hero__skyline" data-depth="2"></div>
-                <div class="hero__cubes">
-                    <div class="hero__parallax-layer" data-depth="8">
-                        <span class="cube cube--1"></span>
-                    </div>
-                    <div class="hero__parallax-layer" data-depth="4">
-                        <span class="cube cube--2"></span>
-                    </div>
-                    <div class="hero__parallax-layer" data-depth="6">
-                        <span class="cube cube--3"></span>
-                    </div>
-                    <div class="hero__parallax-layer" data-depth="3">
-                        <span class="cube cube--4"></span>
-                    </div>
-                    <div class="hero__parallax-layer" data-depth="7">
-                        <span class="cube cube--5"></span>
-                    </div>
-                </div>
-                <div class="hero__overlay"></div>
+      <section class="hero">
+        <div class="hero__scene">
+          <div class="hero__background"></div>
+          <div class="hero__skyline" data-depth="2"></div>
+          <div class="hero__cubes">
+            <div class="hero__parallax-layer" data-depth="8">
+              <span class="cube cube--1"></span>
             </div>
-            <div class="container">
-                <div class="hero__content">
-                    <h1 class="hero__title">Defeat the Enemies
-                        <span>
-                            Collect the Cubes
-                        </span>
-                        <span>
-                            Escape Codexia
-                        </span>
-                    </h1>
-                    <p class="hero__description">
-                        Cubes of Codexia is a card game where players try to defeat enemies, and collect enough cubes to escape the mysterious world of Codexia.
-                    </p>
-                    <a href="#kickstarter" class="button button--primary">
-                        Coming to Kickstarter
-                    </a>
-                </div>
+            <div class="hero__parallax-layer" data-depth="4">
+              <span class="cube cube--2"></span>
             </div>
-            <a href="#about" class="scroll-indicator" aria-label="Scroll to About section">
-                <span class="scroll-indicator__mouse">
-                    <span class="scroll-indicator__wheel"></span>
-                </span>
-
-                <span class="scroll-indicator__text">
-                    Scroll
-                </span>
+            <div class="hero__parallax-layer" data-depth="6">
+              <span class="cube cube--3"></span>
+            </div>
+            <div class="hero__parallax-layer" data-depth="3">
+              <span class="cube cube--4"></span>
+            </div>
+            <div class="hero__parallax-layer" data-depth="7">
+              <span class="cube cube--5"></span>
+            </div>
+          </div>
+          <div class="hero__overlay"></div>
+        </div>
+        <div class="container">
+          <div class="hero__content">
+            <h1 class="hero__title">Conquer the Battles</h1>
+            <h1 class="hero__title">Collect the Cubes</h1>
+            <h1 class="hero__title">Escape Codexia</h1>
+            <p class="hero__description">
+              Cubes of Codexia is a strategic card game where Heroes try to
+              defeat Enemies or Bosses and collect enough Cubes to escape the
+              digital world of Codexia.
+            </p>
+            <a href="#kickstarter" class="button button--primary">
+              Coming to Kickstarter
             </a>
-        </section>
-    </main>
-</body>
+          </div>
+        </div>
+        <a
+          href="#about"
+          class="scroll-indicator"
+          aria-label="Scroll to About section"
+        >
+          <span class="scroll-indicator__mouse">
+            <span class="scroll-indicator__wheel"></span>
+          </span>
 
-<script src="js/main.js"></script>
+          <span class="scroll-indicator__text"> Scroll </span>
+        </a>
+      </section>
+
+      <section class="about" id="about">
+        <div class="container">
+          <div class="about__content">
+            <p class="section-label">About the Game</p>
+            <h2 class="about__title">Escape the digital world of Codexia.</h2>
+            <p class="about__description">
+              Cubes of Codexia is a competitive strategy card game where players
+              build powerful traps, defeat enemies, collect Cubes, and race to
+              escape through a mysterious digital portal.
+            </p>
+            <ul class="about__features">
+              <li>Build powerful trap combinations</li>
+              <li>Defeat unique enemies and bosses</li>
+              <li>Collect Cubes to power the portal</li>
+              <li>Escape before your opponents</li>
+            </ul>
+          </div>
+          <div class="about__image">
+            <img
+              src="assets/images/about-preview.webp"
+              alt="Cubes of Codexia gameplay"
+            />
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+  <script src="js/main.js"></script>
 </html>

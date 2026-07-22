@@ -2,21 +2,18 @@
 
 h1,
 h2,
-h3{
-    font-family:"Space Grotesk", sans-serif;
-    line-height:1.1;
+h3 {
+  font-family: "Space Grotesk", sans-serif;
+  line-height: 1.1;
 }
 
-h1{
-    font-size:clamp(3rem,8vw,6rem);
+p {
+  color: $text-muted;
+  max-width: 65ch;
+  line-height: 1.7;
 }
 
-h2{
-    font-size:clamp(2rem,5vw,3.5rem);
-}
-
-p{
-    color:$text-muted;
-    max-width:65ch;
-    line-height:1.7;
+a {
+  font-size: 0.8rem;
+  text-transform: uppercase;
 }

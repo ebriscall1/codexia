@@ -1,53 +1,53 @@
 @use "../abstracts/variables" as *;
 
 .scroll-indicator {
-    position: absolute;
-    left: 50%;
+  position: absolute;
+  left: 50%;
+  bottom: 2rem;
+  transform: translateX(-50%);
+  display: grid;
+  justify-items: center;
+  gap: 0.5rem;
+  color: $text-muted;
+  z-index: 20;
+  transition: color $transition;
+  bottom: 4rem;
+}
+
+.scroll-indicator:hover {
+  color: $text;
+}
+
+.scroll-indicator__mouse {
+  width: 26px;
+  height: 42px;
+  border: 2px solid rgba(255, 255, 255, 0.45);
+  border-radius: 20px;
+  display: grid;
+  justify-items: center;
+  padding-top: 6px;
+}
+
+.scroll-indicator__wheel {
+  width: 4px;
+  height: 8px;
+  border-radius: 999px;
+  background: $text;
+  animation: scrollWheel 1.8s infinite;
+}
+
+.scroll-indicator__text {
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (min-width: 880px) {
+  .scroll-indicator {
     bottom: 2rem;
-    transform: translateX(-50%);
-    display: grid;
-    justify-items: center;
-    gap: .5rem;
-    color: $text-muted;
-    z-index: 20;
-    transition: color $transition;
-    bottom:4rem;
-}
-
-.scroll-indicator:hover{
-    color: $text;
-}
-
-.scroll-indicator__mouse{
-    width: 26px;
-    height: 42px;
-    border: 2px solid rgba(255,255,255,.45);
-    border-radius: 20px;
-    display: grid;
-    justify-items: center;
-    padding-top: 6px;
-}
-
-.scroll-indicator__wheel{
-    width: 4px;
-    height: 8px;
-    border-radius: 999px;
-    background: $text;
-    animation:scrollWheel 1.8s infinite;
-}
-
-.scroll-indicator__text{
-    font-size:.8rem;
-    letter-spacing:.08em;
-    text-transform:uppercase;
-}
-
-html{
-    scroll-behavior:smooth;
-}
-
-@media(min-width:768px){
-    .scroll-indicator{
-        bottom:2rem;
-    }
+  }
 }

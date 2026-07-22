@@ -1,6 +1,6 @@
 @use "../abstracts/variables" as *;
 
-.container{
-    width:min(92%, $container-width);
-    margin-inline:auto;
+.container {
+  width: min(92%, $container-width);
+  margin: 0 auto;
 }
