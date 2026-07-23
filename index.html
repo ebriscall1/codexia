@@ -46,24 +46,47 @@
           <div class="hero__skyline" data-depth="2"></div>
           <div class="hero__cubes">
             <div class="hero__parallax-layer" data-depth="8">
-              <span class="cube cube--1"></span>
+              <img
+                class="cube cube--1"
+                src="assets/images/blue cube.svg "
+                alt="Blue Cube"
+              />
             </div>
             <div class="hero__parallax-layer" data-depth="4">
-              <span class="cube cube--2"></span>
+              <img
+                class="cube cube--2"
+                src="assets/images/clear cube.svg "
+                alt="Blue Cube"
+              />
             </div>
             <div class="hero__parallax-layer" data-depth="6">
-              <span class="cube cube--3"></span>
+              <img
+                class="cube cube--3"
+                src="assets/images/red cube.svg "
+                alt="Blue Cube"
+              />
             </div>
             <div class="hero__parallax-layer" data-depth="3">
-              <span class="cube cube--4"></span>
+              <img
+                class="cube cube--4"
+                src="assets/images/yellow cube.svg "
+                alt="Blue Cube"
+              />
             </div>
             <div class="hero__parallax-layer" data-depth="7">
-              <span class="cube cube--5"></span>
+              <img
+                class="cube cube--5"
+                src="assets/images/blue cube.svg "
+                alt="Blue Cube"
+              />
             </div>
           </div>
           <div class="hero__overlay"></div>
         </div>
         <div class="container">
+          <div class="hero__box">
+            <img src="assets/images/box.png" alt="Cubes of Codexia gameplay" />
+          </div>
           <div class="hero__content">
             <h1 class="hero__title">Conquer the Battles</h1>
             <h1 class="hero__title">Collect the Cubes</h1>
@@ -74,7 +97,7 @@
               digital world of Codexia.
             </p>
             <a href="#kickstarter" class="button button--primary">
-              Coming to Kickstarter
+              Coming to Kickstarter &#10095;
             </a>
           </div>
         </div>
@@ -116,7 +139,69 @@
           </div>
         </div>
       </section>
+
+      <section class="characters" id="characters">
+        <div class="container">
+          <div class="characters__header">
+            <p class="section-label">
+              Meet
+              <thead></thead>
+              Heroes
+            </p>
+
+            <h2 class="section-title">Choose a Hero</h2>
+
+            <p class="section-description">
+              Every Hero brings a unique playstyle to the world of Codexia.
+            </p>
+          </div>
+
+          <div class="characters__carousel">
+            <button
+              id="prevHero"
+              class="carousel__button"
+              aria-label="Previous Hero"
+            >
+              ←
+            </button>
+
+            <article class="character-card" id="characterCard">
+              <img
+                id="characterImage"
+                src="assets/images/hero-placeholder.webp"
+                alt="Commander Nova"
+              />
+
+              <h3 id="characterName">Commander Nova</h3>
+
+              <p id="characterDescription">
+                Master tactician and leader of the resistance.
+              </p>
+            </article>
+
+            <button
+              id="nextHero"
+              class="carousel__button"
+              aria-label="Next Hero"
+            >
+              →
+            </button>
+          </div>
+
+          <div class="carousel__dots">
+            <button class="dot active"></button>
+            <button class="dot"></button>
+            <button class="dot"></button>
+            <button class="dot"></button>
+            <button class="dot"></button>
+            <button class="dot"></button>
+            <button class="dot"></button>
+            <button class="dot"></button>
+          </div>
+        </div>
+      </section>
     </main>
   </body>
+  <script src="js/characters.js"></script>
   <script src="js/main.js"></script>
 </html>

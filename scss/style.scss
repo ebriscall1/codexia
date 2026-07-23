@@ -11,9 +11,11 @@
 @use "layout/navigation";
 @use "layout/sections";
 
-@use "components/scene";
 @use "components/scroll-indicator";
 @use "components/hero";
+@use "components/scene";
 @use "components/about";
+@use "components/characters";
+@use "components/carousel";
 @use "components/buttons";
 @use "components/footer";

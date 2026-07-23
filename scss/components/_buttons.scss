@@ -1,0 +1,33 @@
+@use "../abstracts/variables" as *;
+
+.nav {
+  .button--primary {
+    background-color: $purple;
+    color: $orange;
+    border: 2px solid $orange;
+    padding: 0.5rem 0.5rem;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+
+    &:hover {
+      background-color: $purple, 10%;
+    }
+  }
+}
+
+.hero__content {
+  .button--primary {
+    background-color: $purple;
+    color: $orange;
+    border: 2px solid $orange;
+    padding: 1rem 1rem;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+
+    &:hover {
+      background-color: $purple, 10%;
+    }
+  }
+}

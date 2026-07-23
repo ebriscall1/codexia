@@ -5,16 +5,28 @@
   display: grid;
   min-height: 100vh;
   align-items: center;
-  min-height: 100vh;
   overflow: hidden;
+}
+
+.hero .container {
+  display: grid;
+  grid-template-columns: 1fr;
+  justify-items: center;
+  row-gap: 2rem;
 }
 
 .hero__content {
   display: grid;
-  position: absolute;
-  top: 15%;
   z-index: 10;
   gap: 1.5rem;
+  margin-right: 1rem;
+  a {
+    display: inline-flex;
+    align-items: center;
+    line-height: 0;
+    width: 100%; /* Uses percentage of the grid column */
+    max-width: 310px;
+  }
 }
 
 .hero__scene {
@@ -107,6 +119,18 @@
   color: $gold;
 }
 
+.hero__box {
+  display: flex;
+  justify-content: center;
+  aspect-ratio: 1;
+}
+
+.hero__box img {
+  height: auto;
+  filter: drop-shadow(4px 4px 10px rgba(0, 0, 0, 0.5));
+  filter: drop-shadow(0px 0px 15px #00ffcc);
+}
+
 @media (min-width: 880px) {
   .hero {
     text-align: left;
@@ -116,7 +140,9 @@
     grid-template-columns: 1fr;
   }
 
-  .hero__skyline {
-    height: 70%;
+  .hero .container {
+    grid-template-columns: auto auto;
+    justify-items: center;
+    row-gap: 2rem;
   }
 }
