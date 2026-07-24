@@ -40,6 +40,7 @@
     </header>
 
     <main>
+      <!-- HERO SECTION -->
       <section class="hero">
         <div class="hero__scene">
           <div class="hero__background"></div>
@@ -114,21 +115,38 @@
         </a>
       </section>
 
-      <section class="about" id="about">
+      <!-- ABOUT THE GAME SECTION -->
+      <section class="about reveal" id="about">
         <div class="container">
           <div class="about__content">
             <p class="section-label">About the Game</p>
-            <h2 class="about__title">Escape the digital world of Codexia.</h2>
-            <p class="about__description">
+            <h2 class="section-title">Escape the digital world of Codexia.</h2>
+            <p class="section-description">
               Cubes of Codexia is a competitive strategy card game where players
               build powerful traps, defeat enemies, collect Cubes, and race to
               escape through a mysterious digital portal.
             </p>
             <ul class="about__features">
-              <li>Build powerful trap combinations</li>
-              <li>Defeat unique enemies and bosses</li>
-              <li>Collect Cubes to power the portal</li>
-              <li>Escape before your opponents</li>
+              <li>
+                <img src="assets/images/red cube.svg" alt="" /><span
+                  >Build powerful trap combinations</span
+                >
+              </li>
+              <li>
+                <img src="assets/images/blue cube.svg" alt="" /><span
+                  >Conquer unique Enemies and Bosses</span
+                >
+              </li>
+              <li>
+                <img src="assets/images/yellow cube.svg" alt="" /><span
+                  >Collect Cubes to Power the portal</span
+                >
+              </li>
+              <li>
+                <img src="assets/images/clear cube.svg" alt="" /><span
+                  >Escape before your opponents</span
+                >
+              </li>
             </ul>
           </div>
           <div class="about__image">
@@ -136,18 +154,23 @@
               src="assets/images/about-preview.webp"
               alt="Cubes of Codexia gameplay"
             />
+            <div class="about__badges">
+              <img
+                src="assets/icons/players.png"
+                alt="amount of players to play"
+              />
+              <img src="assets/icons/age.png" alt="age range to play" />
+              <img src="assets/icons/time.png" alt="amount of time to play" />
+            </div>
           </div>
         </div>
       </section>
 
+      <!-- HERO CAROUSEL SECTION -->
       <section class="characters" id="characters">
         <div class="container">
           <div class="characters__header">
-            <p class="section-label">
-              Meet
-              <thead></thead>
-              Heroes
-            </p>
+            <p class="section-label">Meet the Heroes</p>
 
             <h2 class="section-title">Choose a Hero</h2>
 
@@ -166,14 +189,18 @@
             </button>
 
             <article class="character-card" id="characterCard">
+              <h3 id="characterName">Commander Nova</h3>
               <img
                 id="characterImage"
                 src="assets/images/hero-placeholder.webp"
                 alt="Commander Nova"
               />
-
-              <h3 id="characterName">Commander Nova</h3>
-
+              <p class="character-card__label">Trait</p>
+              <p class="character-card__value" id="characterTrait">Enchanter</p>
+              <p class="character-card__label">Ability</p>
+              <p class="character-card__value" id="characterAbility">
+                Master Trap
+              </p>
               <p id="characterDescription">
                 Master tactician and leader of the resistance.
               </p>
@@ -197,6 +224,64 @@
             <button class="dot"></button>
             <button class="dot"></button>
             <button class="dot"></button>
+          </div>
+        </div>
+      </section>
+
+      <!-- COMPONENTS SECTION -->
+      <section class="components" id="components">
+        <div class="container">
+          <div class="components__header">
+            <p class="section-label">What's in the Box</p>
+
+            <h2 class="section-title">Everything You Need to Save Codexia</h2>
+
+            <p class="section-description">
+              Every copy includes premium game components designed for fast
+              setup and exciting gameplay.
+            </p>
+          </div>
+
+          <div class="components__grid">
+            <!-- Cards -->
+
+            <article class="component-card">
+              <img src="assets/icons/cards.svg" alt="Cards" />
+
+              <h3>170 Cards</h3>
+
+              <p>Heroes, Battles, Traps, Treasure, and Bonus Cubes</p>
+            </article>
+
+            <!-- Cubes -->
+
+            <article class="component-card">
+              <img src="assets/icons/cube.svg" alt="Cube" />
+
+              <h3>47 Cubes</h3>
+
+              <p>Collect Cubes to activate your Portal.</p>
+            </article>
+
+            <!-- Hearts -->
+
+            <article class="component-card">
+              <img src="assets/icons/heart.svg" alt="Heart" />
+
+              <h3>Heart Tiles</h3>
+
+              <p>Track your Hero's health throughout the game.</p>
+            </article>
+
+            <!-- Coins -->
+
+            <article class="component-card">
+              <img src="assets/icons/coin.svg" alt="Coins" />
+
+              <h3>Credit Coins</h3>
+
+              <p>Purchase upgrades and reactivate your Traps.</p>
+            </article>
           </div>
         </div>
       </section>

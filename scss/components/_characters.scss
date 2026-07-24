@@ -31,6 +31,29 @@
   transition:
     opacity 0.35s ease,
     transform 0.35s ease;
+  background: rgba(255, 255, 255, 0.03);
+
+  backdrop-filter: blur(12px);
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+
+  border-radius: 24px;
+
+  padding: 2rem;
+}
+
+@keyframes float {
+  0% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-8px);
+  }
+
+  100% {
+    transform: translateY(0);
+  }
 }
 
 .character-card img {
@@ -39,6 +62,8 @@
   transition:
     0.3s ease,
     filter 0.35s ease;
+  filter: drop-shadow(0 0 25px rgba(0, 255, 255, 0.25));
+  animation: float 6s ease-in-out infinite;
 }
 
 .character-card:hover img {
@@ -58,6 +83,18 @@
     // Applies the glow effect
     filter: drop-shadow(0px 0px 20px #00ffcc);
   }
+}
+
+.character-card__label {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  opacity: 0.6;
+}
+
+.character-card__value {
+  font-size: 1.1rem;
+  font-weight: 600;
 }
 
 .character-card.is-changing {
