@@ -1,17 +1,26 @@
 @use "../abstracts/variables" as *;
 
-body{
-    background:$bg-dark;
-    color:$text;
-    font-family:"Inter", sans-serif;
-    overflow-x:hidden;
+body {
+  background:
+    radial-gradient(circle at top, rgba(0, 220, 255, 0.12), transparent 45%),
+    linear-gradient(180deg, #06131d, #081a27 40%, #091f2d 70%, #07141f);
+  color: $text;
+  font-family: "Inter", sans-serif;
+  overflow-x: hidden;
 }
 
-a{
-    color:inherit;
-    text-decoration:none;
+a {
+  color: inherit;
+  text-decoration: none;
 }
 
-ul{
-    list-style:none;
+ul {
+  list-style: none;
+}
+
+.about,
+.characters,
+.components,
+.cta {
+  background: transparent;
 }

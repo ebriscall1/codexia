@@ -10,6 +10,7 @@
   display: grid;
   align-content: center;
   gap: 1.75rem;
+  transition-delay: 0ms;
 }
 
 .about__features {
@@ -24,6 +25,7 @@
   grid-template-columns: 28px 1fr;
   align-items: center;
   gap: 1rem;
+  transition-delay: calc(var(--delay, 0) * 100ms);
 }
 
 .about__features li::before {
@@ -47,6 +49,7 @@
 
 .about__image {
   position: relative;
+  transition-delay: 200ms;
 }
 
 .about__badges {

@@ -1,7 +1,13 @@
+.container {
+  width: min(1200px, 100% - 2rem);
+  margin-inline: auto;
+}
+
 .reveal {
   opacity: 0;
   transform: translateY(40px);
   transition: opacity 0.7s ease, transform 0.7s ease;
+  will-change: opacity, transform;
 }
 
 .reveal.active {
@@ -67,7 +73,7 @@ body {
 }
 
 body {
-  background: #08101d;
+  background: radial-gradient(circle at top, rgba(0, 220, 255, 0.12), transparent 45%), linear-gradient(180deg, #06131d, #081a27 40%, #091f2d 70%, #07141f);
   color: #edf2ff;
   font-family: "Inter", sans-serif;
   overflow-x: hidden;
@@ -80,6 +86,13 @@ a {
 
 ul {
   list-style: none;
+}
+
+.about,
+.characters,
+.components,
+.cta {
+  background: transparent;
 }
 
 h1,
@@ -186,6 +199,21 @@ a {
 }
 .section {
   padding-block: clamp(4rem, 8vw, 8rem);
+}
+
+.section-title {
+  position: relative;
+}
+
+.section-title::after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 4px;
+  margin-top: 1rem;
+  border-radius: 999px;
+  background: var(--accent-color);
+  opacity: 0.7;
 }
 
 .scroll-indicator {
@@ -425,6 +453,7 @@ html {
   display: grid;
   align-content: center;
   gap: 1.75rem;
+  transition-delay: 0ms;
 }
 
 .about__features {
@@ -439,6 +468,7 @@ html {
   grid-template-columns: 28px 1fr;
   align-items: center;
   gap: 1rem;
+  transition-delay: calc(var(--delay, 0) * 100ms);
 }
 
 .about__features li::before {
@@ -460,6 +490,7 @@ html {
 
 .about__image {
   position: relative;
+  transition-delay: 200ms;
 }
 
 .about__badges {
@@ -514,10 +545,6 @@ html {
   gap: 1.25rem;
   text-align: center;
   transition: opacity 0.35s ease, transform 0.35s ease;
-  background: rgba(255, 255, 255, 0.03);
-  backdrop-filter: blur(12px);
-  border: 1px solid rgba(255, 255, 255, 0.08);
-  border-radius: 24px;
   padding: 2rem;
 }
 
@@ -579,10 +606,12 @@ html {
 
 @media (min-width: 880px) {
   .characters__carousel {
-    grid-template-columns: 80px 1fr 80px;
+    grid-template-columns: auto 1fr auto;
+    max-width: 700px;
+    margin: auto;
   }
   .character-card {
-    max-width: 500px;
+    display: flex;
     margin-inline: auto;
   }
 }
@@ -639,6 +668,22 @@ html {
 }
 .hero__content .button--primary:hover {
   background-color: #b86cff, 10%;
+}
+
+.button {
+  transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
+}
+
+.button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(0, 220, 255, 0.25);
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 24px;
 }
 
 .components {

@@ -4,6 +4,7 @@
 
 $bg-dark: #08101d;
 $bg-surface: #111b2f;
+$accent: #00d7ff;
 
 $text: #edf2ff;
 $text-muted: #98a5bf;
@@ -13,13 +14,18 @@ $orange: #ff8a32;
 $gold: #ffd54d;
 $purple: #b86cff;
 
-$border: rgba(255,255,255,.08);
+$border: rgba(255, 255, 255, 0.08);
 
 // =====================
 // Layout
 // =====================
 
 $container-width: 1200px;
+
+.container {
+  width: min($container-width, calc(100% - 2rem));
+  margin-inline: auto;
+}
 
 $section-spacing: clamp(4rem, 8vw, 8rem);
 
