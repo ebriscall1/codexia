@@ -1,0 +1,24 @@
+.cta {
+  padding-block: $section-spacing;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.cta::before {
+  content: "";
+
+  position: absolute;
+  inset: 0;
+
+  background: radial-gradient(circle, rgba(0, 215, 255, 0.08), transparent 70%);
+
+  pointer-events: none;
+}
+
+.cta__content {
+  display: grid;
+  gap: 1.5rem;
+  max-width: 650px;
+  margin-inline: auto;
+}
