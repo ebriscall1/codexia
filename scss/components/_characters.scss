@@ -1,3 +1,5 @@
+@use "../abstracts/variables" as *;
+
 .characters {
   padding-block: 6rem;
 }
@@ -29,8 +31,8 @@
   gap: 1.25rem;
   text-align: center;
   transition:
-    opacity 0.35s ease,
-    transform 0.35s ease;
+    opacity $transition-normal,
+    transform $transition-normal;
   padding: 2rem;
 }
 
@@ -52,8 +54,8 @@
   max-height: 200px;
   width: auto;
   transition:
-    0.3s ease,
-    filter 0.35s ease;
+    $transition-normal,
+    filter $transition-normal;
   filter: drop-shadow(0 0 25px rgba(0, 255, 255, 0.25));
   animation: float 6s ease-in-out infinite;
 }
@@ -65,8 +67,8 @@
 .character-image {
   // Smoothly transitions both the filter (glow) and transform (zoom)
   transition:
-    transform 0.35s ease,
-    filter 0.35s ease;
+    transform $transition-normal,
+    filter $transition-normal;
 
   &:hover {
     // Zooms the image in slightly by 5%
@@ -96,8 +98,8 @@
 
 .carousel__button {
   transition:
-    transform 0.2s ease,
-    background 0.2s ease;
+    transform $transition-fast,
+    background $transition-fast;
 }
 
 .carousel__button:hover {

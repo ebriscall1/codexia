@@ -1,3 +1,5 @@
+@use "../abstracts/variables" as *;
+
 .footer {
   padding-block: 4rem 2rem;
   border-top: 1px solid rgba(255, 255, 255, 0.08);
@@ -17,7 +19,7 @@
 }
 
 .footer a {
-  transition: 0.25s;
+  transition: $transition-fast;
 }
 
 .footer a:hover {

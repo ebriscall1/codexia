@@ -22,7 +22,7 @@
   margin-right: 1rem;
   max-width: 600px;
   background: linear-gradient(rgba(5, 10, 20, 0.45), rgba(5, 10, 20, 0.15));
-  border-radius: 24px;
+  border-radius: $radius-large;
   padding: 1.5rem;
   a {
     display: inline-flex;
@@ -41,6 +41,7 @@
   z-index: -2;
   transform-style: preserve-3d;
   will-change: transform;
+  pointer-events: none;
 }
 
 .hero__background {
@@ -73,7 +74,7 @@
   width: 350px;
   aspect-ratio: 1;
   transform: translateX(-50%);
-  border-radius: 50%;
+  border-radius: $radius-large;
   background: radial-gradient(
     circle,
     rgba(255, 180, 60, 0.95),

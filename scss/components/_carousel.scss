@@ -1,12 +1,4 @@
-.carousel__button {
-  display: grid;
-  place-items: center;
-  width: 48px;
-  height: 48px;
-  border: none;
-  border-radius: 50%;
-  cursor: pointer;
-}
+@use "../abstracts/variables" as *;
 
 .carousel__dots {
   display: flex;
@@ -18,11 +10,11 @@
 .dot {
   width: 12px;
   height: 12px;
-  border-radius: 50%;
+  border-radius: $radius-large;
   cursor: pointer;
 }
 
 .dot.active {
   transform: scale(1.4);
-  box-shadow: 0 0 12px var(--accent);
+  box-shadow: $shadow-soft;
 }

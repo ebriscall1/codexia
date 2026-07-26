@@ -9,6 +9,14 @@
   gap: 2rem;
 }
 
+.nav__list a {
+  transition: $transition-fast;
+}
+
+.nav__list a:hover {
+  color: $accent;
+}
+
 @media (min-width: 880px) {
   .nav {
     display: grid;

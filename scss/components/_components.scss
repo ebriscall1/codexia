@@ -1,3 +1,5 @@
+@use "../abstracts/variables" as *;
+
 .components {
   padding-block: 6rem;
 }
@@ -20,7 +22,7 @@
   gap: 1rem;
   padding: 2rem;
   text-align: center;
-  border-radius: 1.5rem;
+  border-radius: $radius-large;
 }
 
 @media (min-width: 880px) {
