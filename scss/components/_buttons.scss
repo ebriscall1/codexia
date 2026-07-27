@@ -3,32 +3,34 @@
 .nav,
 .footer__top {
   .button--primary {
-    background-color: $purple;
-    color: $orange;
+    background-color: $cyan;
+    color: $bg-surface;
     border: 2px solid $orange;
     padding: 0.5rem 0.5rem;
     border-radius: $radius-small;
     cursor: pointer;
-    transition: background-color 0.3s ease;
+    transition: background-color $transition-fast transform $transition-fast;
 
     &:hover {
-      background-color: $purple, 10%;
+      background-color: $purple;
     }
   }
 }
 
 .hero__content {
   .button--primary {
-    background-color: $purple;
-    color: $orange;
+    background-color: $cyan;
+    color: $bg-surface;
     border: 2px solid $orange;
     padding: 1rem 1rem;
     border-radius: $radius-small;
     cursor: pointer;
-    transition: background-color 0.3s ease;
+    transition:
+      background-color $transition-fast,
+      transform $transition-fast;
 
     &:hover {
-      background-color: $purple, 10%;
+      background-color: $purple;
     }
   }
 }
@@ -45,13 +47,13 @@
 
 .button {
   transition:
-    transform 0.25s ease,
+    transform $transition-fast,
     box-shadow $transition-fast,
-    background 0.25s ease;
+    background-color $transition-fast;
 }
 
 .button:hover {
-  transform: translateY(-2px);
+  transform: translateY(-6px);
   box-shadow: $shadow-soft;
 }
 

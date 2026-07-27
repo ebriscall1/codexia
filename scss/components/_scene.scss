@@ -2,7 +2,7 @@
 
 .cube {
   position: absolute;
-  width: 26px;
+  width: 150px;
   aspect-ratio: 1;
 }
 
@@ -22,7 +22,7 @@
     top: 25%;
     right: 12%;
     animation: float 11s ease-in-out infinite;
-    width: 18px;
+    width: 95px;
     rotate: 115deg;
   }
 
@@ -30,7 +30,7 @@
     top: 45%;
     left: 75%;
     animation: float 9s ease-in-out infinite;
-    width: 38px;
+    width: 60px;
     rotate: 5deg;
   }
 
@@ -38,7 +38,7 @@
     bottom: 22%;
     left: 18%;
     animation: float 13s ease-in-out infinite;
-    width: 22px;
+    width: 40px;
     rotate: 95deg;
   }
 
@@ -46,7 +46,7 @@
     bottom: 35%;
     right: 22%;
     animation: float 10s ease-in-out infinite;
-    width: 30px;
+    width: 85px;
     rotate: 175deg;
   }
 }
