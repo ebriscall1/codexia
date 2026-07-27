@@ -3,9 +3,19 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
+    <meta
+      name="description"
+      content="In this competitive strategy card game. You and your fellow Heroes will build traps, conquer battles, collect Cubes, and escape the digital world off Codexia."
+    />
+    <meta property="og:title" content="Cubes of Codexia" />
+    <meta
+      property="og:description"
+      content="A competitive strategy card game coming to Kickstarter."
+    />
+    <meta property="og:image" content="assets/images/social-preview.webp" />
     <title>Cubes of Codexia</title>
 
+    <link rel="icon" type="image/png" href="/assets/images/clear cube.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -21,8 +31,12 @@
           <a href="#" class="logo">
             <img src="assets/icons/logo.svg " alt="Cubes of Codexia" />
           </a>
-          <button class="nav-toggle" aria-label="Open Navigation">
-            &#9776;
+          <button
+            class="nav-toggle"
+            aria-label="Open Navigation"
+            aria-expanded="false"
+          >
+            ☰
           </button>
           <nav class="nav">
             <ul class="nav__list">
@@ -191,11 +205,7 @@
             <article class="character-card card" id="characterCard">
               <div>
                 <h3 id="characterName">Commander Nova</h3>
-                <img
-                  id="characterImage"
-                  src="assets/images/hero-placeholder.webp"
-                  alt="Commander Nova"
-                />
+                <img id="characterImage" src="" alt="" />
               </div>
               <div>
                 <p class="character-card__label">Trait</p>
@@ -351,4 +361,5 @@
   <script src="js/characters.js"></script>
   <script src="js/main.js"></script>
   <script src="js/scrollReveal.js"></script>
+  <script src="js/navigation.js"></script>
 </html>

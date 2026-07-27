@@ -11,7 +11,7 @@ const heroes = [
 
   {
     name: "Anron",
-    trait: "Enchanter",
+    trait: "Wizard",
     ability: "Renew either 1 Spirit OR 1 Spell",
     image: "assets/images/heroes/anron.png",
     description: "A Wizard capable of magical attacks.",
@@ -19,47 +19,47 @@ const heroes = [
 
   {
     name: "Rowan",
-    trait: "Enchanter",
-    ability: "Renew either 1 Spirit OR 1 Spell",
+    trait: "Survivalist",
+    ability: "Regain 7 Heart tiles",
     image: "assets/images/heroes/rowan.png",
     description: "A Survivalist for the digital battlefield.",
   },
 
   {
     name: "Sakuro",
-    trait: "Enchanter",
-    ability: "Renew either 1 Spirit OR 1 Spell",
+    trait: "Ninja",
+    ability: "View and reorder top 3 Battle deck cards",
     image: "assets/images/heroes/sakuro.png",
     description: "A stealth Ninja avoiding attacks.",
   },
 
   {
     name: "Digit",
-    trait: "Enchanter",
-    ability: "Renew either 1 Spirit OR 1 Spell",
+    trait: "Robot",
+    ability: "Regain 3 Credit Coins",
     image: "assets/images/heroes/digit.png",
     description: "A Robot with Creative capabilities.",
   },
 
   {
     name: "Jasmine",
-    trait: "Enchanter",
-    ability: "Renew either 1 Spirit OR 1 Spell",
+    trait: "Soldier",
+    ability: "Renew either 2 Aerial Traps OR 1 Upgrade",
     image: "assets/images/heroes/jasmine.png",
     description: "A Soldier skilled in combat and strategy.",
   },
 
   {
     name: "Fury",
-    trait: "Enchanter",
-    ability: "Renew either 1 Spirit OR 1 Spell",
+    trait: "Warrior",
+    ability: "Renew either 2 Ground Traps OR 1 Upgrade",
     image: "assets/images/heroes/fury.png",
     description: "A strong Warrior fighting for justice.",
   },
   {
     name: "Maverick",
-    trait: "Enchanter",
-    ability: "Renew either 1 Spirit OR 1 Spell",
+    trait: "Hunter",
+    ability: "Renew either 2 Aquatic Traps OR 1 Upgrade",
     image: "assets/images/heroes/maverick.png",
     description: "A Hunter with exceptional tracking skills.",
   },
