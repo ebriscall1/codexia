@@ -6,6 +6,9 @@
   top: 0;
   left: 0;
   z-index: 100;
+  background: rgba(8, 18, 28, 0.96);
+  backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
 }
 
 .header__wrapper {
@@ -47,9 +50,6 @@
   }
   .nav-toggle {
     display: none;
-  }
-  .header {
-    grid-template-columns: auto 1fr;
   }
   .header__wrapper {
     grid-template-columns: auto 1fr auto;

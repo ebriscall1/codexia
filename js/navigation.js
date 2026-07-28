@@ -18,3 +18,13 @@ navLinks.forEach((link) => {
     navToggle.innerHTML = "☰";
   });
 });
+
+window.addEventListener("resize", () => {
+  if (window.innerWidth >= 1000) {
+    nav.classList.remove("is-open");
+
+    navToggle.innerHTML = "☰";
+
+    navToggle.setAttribute("aria-expanded", false);
+  }
+});

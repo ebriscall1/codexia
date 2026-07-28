@@ -3,13 +3,17 @@
 .nav,
 .footer__top {
   .button--primary {
+    width: max-content;
+    margin: auto;
     background-color: $cyan;
     color: $bg-surface;
     border: 2px solid $orange;
     padding: 0.5rem 0.5rem;
     border-radius: $radius-small;
     cursor: pointer;
-    transition: background-color $transition-fast transform $transition-fast;
+    transition:
+      background-color $transition-fast,
+      transform $transition-fast;
 
     &:hover {
       background-color: $purple;
