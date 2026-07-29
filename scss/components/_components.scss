@@ -17,16 +17,23 @@
 }
 
 .component-card {
-  display: grid;
-  justify-items: center;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
   gap: 1rem;
   padding: 2rem;
   text-align: center;
   border-radius: $radius-large;
 }
 
-@media (min-width: 880px) {
+@media (min-width: 500px) {
   .components__grid {
     grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1000px) {
+  .components__grid {
+    grid-template-columns: repeat(3, 1fr);
   }
 }

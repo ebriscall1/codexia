@@ -68,3 +68,23 @@
   outline: 2px solid $accent;
   outline-offset: 4px;
 }
+
+.cta {
+  .button--primary {
+    font-size: 0.8rem;
+    width: max-content;
+    background-color: $cyan;
+    color: $bg-surface;
+    border: 2px solid $orange;
+    border-radius: $radius-small;
+    cursor: pointer;
+    padding: 0.5rem 0.5rem;
+    transition:
+      background-color $transition-fast,
+      transform $transition-fast;
+
+    &:hover {
+      background-color: $purple;
+    }
+  }
+}

@@ -1,7 +1,53 @@
 @use "../abstracts/variables" as *;
 
+.hero__cubes {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
 .characters {
   padding-block: 6rem;
+}
+
+.characters__scene {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  .cube--1 {
+    top: 12%;
+    left: 6%;
+    width: 65px;
+    animation: float 14s ease-in-out infinite;
+  }
+
+  .cube--2 {
+    top: 28%;
+    right: 10%;
+    width: 48px;
+    animation: float 17s ease-in-out infinite;
+  }
+
+  .cube--3 {
+    bottom: 18%;
+    left: 12%;
+    width: 28px;
+    animation: float 15s ease-in-out infinite;
+  }
+
+  .cube--4 {
+    bottom: 12%;
+    right: 18%;
+    width: 82px;
+    animation: float 19s ease-in-out infinite;
+  }
+}
+
+.characters .container {
+  position: relative;
+  z-index: 2;
 }
 
 .characters__header {
