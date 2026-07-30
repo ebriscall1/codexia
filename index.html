@@ -112,21 +112,10 @@
               the digital world of Codexia.
             </p>
             <a href="#kickstarter" class="button button--primary">
-              Coming to Kickstarter &#10095;
+              Coming to Kickstarter
             </a>
           </div>
         </div>
-        <a
-          href="#about"
-          class="scroll-indicator"
-          aria-label="Scroll to About section"
-        >
-          <span class="scroll-indicator__mouse">
-            <span class="scroll-indicator__wheel"></span>
-          </span>
-
-          <span class="scroll-indicator__text"> Scroll </span>
-        </a>
       </section>
 
       <!-- ABOUT THE GAME SECTION -->
@@ -308,7 +297,7 @@
             <!-- Hearts -->
 
             <article class="component-card card">
-              <h3>Heart Tiles</h3>
+              <h3>Hearts</h3>
               <img src="assets/images/components/hearts.webp" alt="Heart" />
               <p>Track your Hero's health throughout the game.</p>
             </article>
@@ -324,7 +313,7 @@
             <!-- Armour & Potion Tiles -->
 
             <article class="component-card card">
-              <h3>Armour and Potion Tiles</h3>
+              <h3>Treasure</h3>
               <img
                 src="assets/images/components/potions-armour.webp"
                 alt="Coins"
@@ -349,51 +338,68 @@
       <!-- CTA SECTION -->
       <section class="cta reveal" id="kickstarter">
         <div class="container">
-          <div class="cta__content">
-            <p class="section-label">Stay Updated</p>
+          <div class="cta__content" id="ctaCard">
+            <div class="cta__default" id="defaultContent">
+              <p class="section-label">Stay Updated</p>
 
-            <h2 class="section-title">Ready to Escape Codexia?</h2>
+              <h2 class="section-title">Ready to Escape Codexia?</h2>
 
-            <p class="section-description">
-              Join the launch list and be among the first to hear when Cubes of
-              Codexia goes live on Kickstarter.
-            </p>
+              <p class="section-description">
+                Join the launch list and be among the first to hear when Cubes
+                of Codexia goes live on Kickstarter.
+              </p>
 
-            <form
-              class="cta__form"
-              action="https://formspree.io/f/YOUR_FORM_ID"
-              method="POST"
-            >
-              <label class="visually-hidden" for="email"> Email Address </label>
+              <form
+                class="cta__form"
+                action="https://formspree.io/f/xanedovb"
+                method="POST"
+              >
+                <label class="visually-hidden" for="email">
+                  Email Address
+                </label>
 
-              <div class="cta__input">
-                <svg
-                  class="cta__icon"
-                  xmlns="http://www.w3.org/2000/svg"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  aria-hidden="true"
-                >
-                  <path d="M4 4h16v16H4z" />
-                  <path d="M4 6l8 6 8-6" />
-                </svg>
-                <input
-                  id="email"
-                  name="email"
-                  placeholder="Enter your email"
-                  required
-                />
-              </div>
-              <button class="button button--primary" type="submit">
-                Notify Me
-              </button>
-            </form>
-            <p class="cta__privacy">
-              Get notified when Cubes of Codexia launches on Kickstarter. No
-              spam—just major updates.
-            </p>
+                <div class="cta__input">
+                  <svg
+                    class="cta__icon"
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    aria-hidden="true"
+                  >
+                    <path d="M4 4h16v16H4z" />
+                    <path d="M4 6l8 6 8-6" />
+                  </svg>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Enter your email"
+                    required
+                  />
+                </div>
+                <button class="button button--primary" type="submit">
+                  Notify Me
+                </button>
+              </form>
+              <p class="cta__privacy">
+                Get notified when Cubes of Codexia launches on Kickstarter. No
+                spam—just major updates.
+              </p>
+            </div>
+            <div class="cta__success" id="successMessage" hidden>
+              <div class="cta__success-icon">✓</div>
+
+              <h3>Portal Link Established</h3>
+
+              <p>
+                Thanks for joining the resistance. You'll be among the first to
+                know when
+                <strong>Cubes of Codexia</strong>
+                launches on Kickstarter.
+              </p>
+            </div>
           </div>
         </div>
       </section>
@@ -411,7 +417,7 @@
 
               <a href="#gameplay">How to Play</a>
 
-              <a href="#characters">Characters</a>
+              <a href="#characters">Heroes</a>
 
               <a href="#components">Components</a>
             </nav>
@@ -433,10 +439,11 @@
         </div>
       </footer>
     </main>
+    <script src="js/parallax.js"></script>
+    <script src="js/characters.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/scrollReveal.js"></script>
+    <script src="js/cta.js"></script>
+    <script src="js/navigation.js"></script>
   </body>
-  <script src="js/parallax.js"></script>
-  <script src="js/characters.js"></script>
-  <script src="js/main.js"></script>
-  <script src="js/scrollReveal.js"></script>
-  <script src="js/navigation.js"></script>
 </html>

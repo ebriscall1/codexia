@@ -26,6 +26,18 @@
   border-radius: $radius-large;
 }
 
+.component-card img {
+  border-radius: $radius-large;
+}
+
+.component-card h3 {
+  font-size: clamp(1.5rem, 2.5vw, 3rem);
+}
+
+.component-card p {
+  font-size: clamp(0.5rem, 2.5vw, 1rem);
+}
+
 @media (min-width: 500px) {
   .components__grid {
     grid-template-columns: repeat(2, 1fr);

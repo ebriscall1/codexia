@@ -851,6 +851,18 @@ html {
   border-radius: 24px;
 }
 
+.component-card img {
+  border-radius: 24px;
+}
+
+.component-card h3 {
+  font-size: clamp(1.5rem, 2.5vw, 3rem);
+}
+
+.component-card p {
+  font-size: clamp(0.5rem, 2.5vw, 1rem);
+}
+
 @media (min-width: 500px) {
   .components__grid {
     grid-template-columns: repeat(2, 1fr);
@@ -947,6 +959,50 @@ html {
   display: grid;
   gap: 1.5rem;
   margin-inline: auto;
+  transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+.cta__content.is-submitting {
+  opacity: 0.25;
+  transform: scale(0.98);
+}
+
+.cta__default {
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.cta__default.is-hidden {
+  opacity: 0;
+  transform: translateY(-12px);
+}
+
+.cta__success {
+  display: none;
+  opacity: 0;
+  transform: translateY(15px);
+  gap: 1rem;
+  justify-items: center;
+  text-align: center;
+  animation: fadeUp 0.5s ease;
+  transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+.cta__success.is-visible {
+  display: grid;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.cta__success-icon {
+  width: 72px;
+  height: 72px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: rgba(0, 220, 255, 0.15);
+  color: #00d7ff;
+  font-size: 2rem;
+  font-weight: 700;
 }
 
 @media (min-width: 1000px) {
