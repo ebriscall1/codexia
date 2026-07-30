@@ -846,6 +846,36 @@ html {
   background-color: #b86cff;
 }
 
+#copy-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  margin-left: 8px;
+  padding: 6px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+}
+
+/* Forces the SVG to stay exactly 18px by 18px */
+#copy-icon {
+  width: 18px;
+  height: 18px;
+  color: #aaa; /* Initial sleek grey color */
+  transition: color 0.2s ease;
+}
+
+#copy-btn:hover #copy-icon {
+  color: #fff; /* Highlights white on hover */
+}
+
+/* Success state styles applied via JavaScript */
+#copy-btn.success #copy-icon {
+  color: #4cd137; /* Clean green checkmark */
+}
+
 .card {
   background: rgba(255, 255, 255, 0.03);
   backdrop-filter: blur(12px);
@@ -1061,11 +1091,42 @@ html {
 }
 
 .footer a {
-  transition: 0.2s ease;
+  transition: color 0.2s ease, opacity 0.2s ease;
 }
 
 .footer a:hover {
   color: #00d7ff;
+}
+
+.email-wrapper {
+  display: flex;
+  align-items: center;
+  background: #2e2e38;
+  padding: 6px 12px;
+  margin-top: 0.5rem;
+  border-radius: 6px;
+  border: 1px solid #444;
+}
+
+#email-text {
+  font-weight: bold;
+  color: #b7c5d3;
+}
+
+#copy-btn {
+  background: none;
+  border: none;
+  color: #aaa;
+  cursor: pointer;
+  margin-left: 8px;
+  padding: 2px 5px;
+  border-radius: 4px;
+  transition: all 0.2s ease;
+}
+
+#copy-btn:hover {
+  background: #444;
+  color: #fff;
 }
 
 .footer__bottom {

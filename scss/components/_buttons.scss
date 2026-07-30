@@ -88,3 +88,33 @@
     }
   }
 }
+
+#copy-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  margin-left: 8px;
+  padding: 6px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+}
+
+/* Forces the SVG to stay exactly 18px by 18px */
+#copy-icon {
+  width: 18px;
+  height: 18px;
+  color: #aaa; /* Initial sleek grey color */
+  transition: color 0.2s ease;
+}
+
+#copy-btn:hover #copy-icon {
+  color: #fff; /* Highlights white on hover */
+}
+
+/* Success state styles applied via JavaScript */
+#copy-btn.success #copy-icon {
+  color: #4cd137; /* Clean green checkmark */
+}

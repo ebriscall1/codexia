@@ -19,11 +19,44 @@
 }
 
 .footer a {
-  transition: $transition-fast;
+  transition:
+    color $transition-fast,
+    opacity $transition-fast;
 }
 
 .footer a:hover {
   color: $accent;
+}
+
+.email-wrapper {
+  display: flex;
+  align-items: center;
+  background: #2e2e38;
+  padding: 6px 12px;
+  margin-top: 0.5rem;
+  border-radius: 6px;
+  border: 1px solid #444;
+}
+
+#email-text {
+  font-weight: bold;
+  color: $text-muted;
+}
+
+#copy-btn {
+  background: none;
+  border: none;
+  color: #aaa;
+  cursor: pointer;
+  margin-left: 8px;
+  padding: 2px 5px;
+  border-radius: 4px;
+  transition: all 0.2s ease;
+}
+
+#copy-btn:hover {
+  background: #444;
+  color: #fff;
 }
 
 .footer__bottom {
