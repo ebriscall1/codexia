@@ -1,4 +1,4 @@
-const dots = document.querySelectorAll(".dot");
+let isAnimating = false;
 
 const heroes = [
   {
@@ -67,6 +67,7 @@ const heroes = [
 
 let currentHero = 0;
 
+const dotsContainer = document.getElementById("carouselDots");
 const name = document.getElementById("characterName");
 const image = document.getElementById("characterImage");
 const trait = document.getElementById("characterTrait");
@@ -74,7 +75,34 @@ const ability = document.getElementById("characterAbility");
 const description = document.getElementById("characterDescription");
 const card = document.getElementById("characterCard");
 
+let touchStartX = 0;
+let touchEndX = 0;
+
+heroes.forEach((hero, index) => {
+  const dot = document.createElement("button");
+  dot.classList.add("dot");
+
+  if (index === 0) {
+    dot.classList.add("active");
+  }
+  dot.setAttribute("aria-label", `View ${hero.name}`);
+
+  dot.addEventListener("click", () => {
+    currentHero = index;
+    changeHero(currentHero);
+  });
+  dotsContainer.appendChild(dot);
+});
+
+let dots = document.querySelectorAll(".dot");
+
 function displayHero(index) {
+  function preloadHeroImages() {
+    heroes.forEach((hero) => {
+      const img = new Image();
+      img.src = hero.image;
+    });
+  }
   const hero = heroes[index];
   image.src = hero.image;
   image.alt = hero.name;
@@ -85,9 +113,11 @@ function displayHero(index) {
 
   dots.forEach((dot) => {
     dot.classList.remove("active");
+    dot.setAttribute("aria-selected", "false");
   });
 
   dots[index].classList.add("active");
+  dots[index].setAttribute("aria-selected", "true");
 }
 
 displayHero(currentHero);
@@ -119,21 +149,54 @@ function nextHero() {
 }
 
 function changeHero(index) {
+  if (isAnimating) return;
+
+  isAnimating = true;
+
   card.classList.add("is-changing");
 
   setTimeout(() => {
     displayHero(index);
 
     card.classList.remove("is-changing");
+
+    isAnimating = false;
   }, 350);
 }
 
+// Next & Previous Mouse/Swipe
+card.addEventListener("touchstart", (event) => {
+  touchStartX = event.changedTouches[0].clientX;
+});
+
+card.addEventListener("touchend", (event) => {
+  touchEndX = event.changedTouches[0].clientX;
+
+  handleSwipe();
+});
+
+function handleSwipe() {
+  const swipeDistance = touchEndX - touchStartX;
+
+  // Ignore tiny accidental movements
+  if (Math.abs(swipeDistance) < 50) {
+    return;
+  }
+
+  if (swipeDistance > 0) {
+    previousHero();
+  } else {
+    nextHero();
+  }
+}
+
+// Next & Previous Keyboard
 document.addEventListener("keydown", (event) => {
   if (event.key === "ArrowRight") {
     nextHero();
   }
 
   if (event.key === "ArrowLeft") {
-    prevHero();
+    previousHero();
   }
 });
