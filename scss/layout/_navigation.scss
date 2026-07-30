@@ -17,7 +17,34 @@
 }
 
 .nav__list a {
+  position: relative;
+  display: inline-block;
+
+  transition:
+    color $transition-fast,
+    opacity $transition-fast;
+}
+
+.nav__list a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -0.45rem;
+  width: 100%;
+  height: 2px;
+  background: $accent;
+  transform: scaleX(0);
+  transform-origin: center;
   transition: $transition-fast;
+}
+
+.nav__list a:hover::after,
+.nav__list a.active::after {
+  transform: scaleX(1);
+}
+
+.nav__list a.active {
+  color: $accent;
 }
 
 .nav__list a:hover {
