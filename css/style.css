@@ -40,6 +40,15 @@
     transform: translateY(0);
   }
 }
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
 *,
 *::before,
 *::after {
@@ -464,6 +473,7 @@ html {
 .hero__box {
   display: flex;
   justify-content: center;
+  animation: heroFloat 7s ease-in-out infinite;
 }
 
 .hero__box img {
@@ -473,6 +483,14 @@ html {
   filter: drop-shadow(4px 4px 10px rgba(0, 0, 0, 0.5)) drop-shadow(0px 0px 15px #00ffcc);
 }
 
+@keyframes heroFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
 @media (min-width: 1000px) {
   .hero {
     text-align: left;
@@ -684,7 +702,7 @@ html {
   justify-items: center;
   gap: 1.25rem;
   text-align: center;
-  transition: opacity 0.35s ease, transform 0.35s ease;
+  transition: opacity 0.35s ease, transform 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease;
   padding: 2rem;
 }
 
@@ -699,23 +717,18 @@ html {
     transform: translateY(0);
   }
 }
+.character-card:hover {
+  transform: translateY(-6px) scale(1.02);
+}
+
 .character-card img {
   max-height: 200px;
   width: auto;
-  transition: 0.35s ease, filter 0.35s ease;
-  filter: drop-shadow(0 0 25px rgba(0, 255, 255, 0.25));
   animation: float 6s ease-in-out infinite;
+  transition: 0.35s ease, transform 0.35s ease, filter 0.35s ease;
+  filter: drop-shadow(0 0 25px rgba(0, 255, 255, 0.25));
 }
-
-.character-card:hover img {
-  transform: scale(1.03);
-}
-
-.character-image {
-  transition: transform 0.35s ease, filter 0.35s ease;
-}
-.character-image:hover {
-  transform: scale(1.05);
+.character-card img:hover {
   filter: drop-shadow(0px 0px 20px #00ffcc);
 }
 

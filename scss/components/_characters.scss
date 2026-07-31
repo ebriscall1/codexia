@@ -78,7 +78,9 @@
   text-align: center;
   transition:
     opacity $transition-normal,
-    transform $transition-normal;
+    transform $transition-normal,
+    border-color $transition-normal,
+    box-shadow $transition-normal;
   padding: 2rem;
 }
 
@@ -96,30 +98,21 @@
   }
 }
 
+.character-card:hover {
+  transform: translateY(-6px) scale(1.02);
+}
+
 .character-card img {
   max-height: 200px;
   width: auto;
+  animation: float 6s ease-in-out infinite;
   transition:
     $transition-normal,
-    filter $transition-normal;
-  filter: drop-shadow(0 0 25px rgba(0, 255, 255, 0.25));
-  animation: float 6s ease-in-out infinite;
-}
-
-.character-card:hover img {
-  transform: scale(1.03);
-}
-
-.character-image {
-  // Smoothly transitions both the filter (glow) and transform (zoom)
-  transition:
     transform $transition-normal,
     filter $transition-normal;
+  filter: drop-shadow(0 0 25px rgba(0, 255, 255, 0.25));
 
   &:hover {
-    // Zooms the image in slightly by 5%
-    transform: scale(1.05);
-
     // Applies the glow effect
     filter: drop-shadow(0px 0px 20px #00ffcc);
   }
