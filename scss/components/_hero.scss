@@ -104,12 +104,14 @@
   );
 }
 
-.hero__title--purple,
-.hero__title--orange,
-.hero__title--yellow {
+.hero__title {
   text-transform: uppercase;
   font-size: clamp(1rem, 7vw, 3rem);
-  line-height: 0.9;
+  line-height: 1.5;
+}
+
+.hero__title span {
+  display: block;
 }
 
 .hero__title--purple {

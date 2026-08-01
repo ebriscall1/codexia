@@ -1,0 +1,55 @@
+@use "../abstracts/variables" as *;
+
+.error__logo {
+  width: clamp(180px, 30vw, 320px);
+  height: auto;
+  margin-inline: auto;
+  margin-bottom: 2rem;
+}
+
+.error-page {
+  min-height: 100vh;
+  display: grid;
+  gap: 2rem;
+  padding: 2rem;
+  place-items: center;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.error-page .container {
+  max-width: 720px;
+  display: grid;
+  gap: 1.5rem;
+  justify-items: center;
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: $radius-large;
+  padding: clamp(2rem, 5vw, 4rem);
+}
+
+.error-page h1 {
+  font-size: clamp(5rem, 16vw, 10rem);
+  line-height: 0.9;
+  color: $accent;
+  animation: pulseGlow 4s ease-in-out infinite;
+}
+
+.error-page p {
+  max-width: 40ch;
+}
+
+@keyframes pulseGlow {
+  0%,
+  100% {
+    opacity: 0.9;
+    text-shadow: 0 0 20px rgba(0, 255, 255, 0.25);
+  }
+
+  50% {
+    opacity: 1;
+    text-shadow: 0 0 35px rgba(0, 255, 255, 0.6);
+  }
+}

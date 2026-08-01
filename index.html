@@ -3,26 +3,57 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cubes of Codexia | Competitive Strategy Card Game</title>
     <meta
       name="description"
-      content="In this competitive strategy card game. You and your fellow Heroes will build traps, conquer battles, collect Cubes, and escape the digital world off Codexia."
+      content="In this competitive strategy card game. You and your fellow Heroes will build traps, conquer battles, collect Cubes, and escape the digital world of Codexia."
     />
+    <meta name="author" content="Evan Briscall" />
+    <link rel="canonical" href="https://codexia.ca/" />
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <meta name="twitter:title" content="Cubes of Codexia" />
+    <meta
+      name="twitter:image"
+      content="https://codexia.ca/assets/images/skyline.png"
+    />
+    <meta
+      name="twitter:description"
+      content="Build traps, conquer battles, collect Cubes, and escape the digital world of Codexia."
+    />
+    <!-- Open Graph -->
     <meta property="og:title" content="Cubes of Codexia" />
     <meta
       property="og:description"
       content="A competitive strategy card game coming to Kickstarter."
     />
-    <meta property="og:image" content="assets/images/social-preview.webp" />
-    <title>Cubes of Codexia</title>
-
-    <link rel="icon" type="image/png" href="/assets/images/clear cube.svg" />
+    <meta
+      name="keywords"
+      content="board game, card game, strategy game, Kickstarter, Cubes of Codexia"
+    />
+    <meta
+      property="og:image"
+      content="https://codexia.ca/assets/images/skyline.png"
+    />
+    <meta property="og:url" content="https://codexia.ca/" />
+    <meta property="og:type" content="website" />
+    <!-- Icons -->
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="/assets/images/clear cube.svg"
+    />
+    <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="preload" as="image" href="assets/images/hero-box.webp" />
+    <!-- Preload -->
+    <link rel="preload" as="image" href="assets/images/skyline.png" />
+    <!-- CSS -->
     <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
@@ -30,7 +61,7 @@
       <div class="container">
         <div class="header__wrapper">
           <a href="#" class="logo">
-            <img src="assets/icons/logo.svg " alt="Cubes of Codexia" />
+            <img src="assets/icons/logo.svg" alt="Cubes of Codexia" />
           </a>
           <button
             class="nav-toggle"
@@ -64,35 +95,35 @@
             <div class="hero__parallax-layer" data-depth="8">
               <img
                 class="cube cube--1"
-                src="assets/images/blue cube.svg "
+                src="assets/images/blue cube.svg"
                 alt="Blue Cube"
               />
             </div>
             <div class="hero__parallax-layer" data-depth="4">
               <img
                 class="cube cube--2"
-                src="assets/images/clear cube.svg "
-                alt="Blue Cube"
+                src="assets/images/clear cube.svg"
+                alt="Clear Cube"
               />
             </div>
             <div class="hero__parallax-layer" data-depth="6">
               <img
                 class="cube cube--3"
-                src="assets/images/red cube.svg "
-                alt="Blue Cube"
+                src="assets/images/red cube.svg"
+                alt="Red Cube"
               />
             </div>
             <div class="hero__parallax-layer" data-depth="3">
               <img
                 class="cube cube--4"
-                src="assets/images/yellow cube.svg "
-                alt="Blue Cube"
+                src="assets/images/yellow cube.svg"
+                alt="Yellow Cube"
               />
             </div>
             <div class="hero__parallax-layer" data-depth="7">
               <img
                 class="cube cube--5"
-                src="assets/images/blue cube.svg "
+                src="assets/images/blue cube.svg"
                 alt="Blue Cube"
               />
             </div>
@@ -101,12 +132,14 @@
         </div>
         <div class="hero__container">
           <div class="hero__box">
-            <img src="assets/images/box.png" alt="Cubes of Codexia gameplay" />
+            <img src="assets/images/box.png" alt="Cubes of Codexia game box" />
           </div>
           <div class="hero__content">
-            <h1 class="hero__title--purple">Conquer Battles</h1>
-            <h1 class="hero__title--orange">Collect Cubes</h1>
-            <h1 class="hero__title--yellow">Escape Codexia</h1>
+            <h1 class="hero__title">
+              <span class="hero__title--purple">Conquer Battles</span>
+              <span class="hero__title--orange">Collect Cubes</span>
+              <span class="hero__title--yellow">Escape Codexia</span>
+            </h1>
             <p class="hero__description">
               Cubes of Codexia is a 2-5 player strategic card game where Heroes
               try to defeat Enemies or Bosses and collect enough Cubes to escape
@@ -134,24 +167,30 @@
               <li>
                 <img
                   src="assets/images/red cube.svg"
-                  loading="lazy"
                   alt=""
+                  aria-hidden="true"
                 /><span>Build powerful trap combinations</span>
               </li>
               <li>
-                <img src="assets/images/blue cube.svg" alt="" /><span
-                  >Conquer unique Enemies and Bosses</span
-                >
+                <img
+                  src="assets/images/blue cube.svg"
+                  alt=""
+                  aria-hidden="true"
+                /><span>Conquer unique Enemies and Bosses</span>
               </li>
               <li>
-                <img src="assets/images/yellow cube.svg" alt="" /><span
-                  >Collect Cubes to Power the portal</span
-                >
+                <img
+                  src="assets/images/yellow cube.svg"
+                  alt=""
+                  aria-hidden="true"
+                /><span>Collect Cubes to Power the portal</span>
               </li>
               <li>
-                <img src="assets/images/clear cube.svg" alt="" /><span
-                  >Escape before your opponents</span
-                >
+                <img
+                  src="assets/images/clear cube.svg"
+                  alt=""
+                  aria-hidden="true"
+                /><span>Escape before your opponents</span>
               </li>
             </ul>
           </div>
@@ -442,7 +481,7 @@
                   <!-- The SVG Container controls the size -->
                   <svg
                     id="copy-icon"
-                    xmlns="http://w3.org"
+                    xmlns="http://www.w3.org/2000/svg"
                     viewBox="0 0 24 24"
                     fill="none"
                     stroke="currentColor"

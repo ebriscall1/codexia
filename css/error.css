@@ -1,0 +1,13 @@
+.error-page {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.error-page h1 {
+  font-size: clamp(5rem, 16vw, 10rem);
+  line-height: 0.9;
+}/*# sourceMappingURL=error.css.map */
