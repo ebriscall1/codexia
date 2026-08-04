@@ -11,15 +11,15 @@
 @use "layout/navigation";
 @use "layout/sections";
 
-@use "components/scroll-indicator";
-@use "components/hero";
-@use "components/scene";
 @use "components/about";
-@use "components/characters";
-@use "components/carousel";
 @use "components/buttons";
 @use "components/card";
-@use "components/components";
+@use "components/carousel";
+@use "components/characters";
 @use "components/cta";
+@use "components/error";
 @use "components/footer";
-@use "components/error.scss";
+@use "components/game-components";
+@use "components/hero";
+@use "components/scene";
+@use "components/scroll-indicator";

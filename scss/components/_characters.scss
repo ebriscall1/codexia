@@ -1,14 +1,15 @@
 @use "../abstracts/variables" as *;
 
-.hero__cubes {
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
+.characters {
+  position: relative;
+  isolation: isolate;
   overflow: hidden;
+  scroll-margin-top: 75px;
 }
 
-.characters {
-  padding-block: 6rem;
+.characters__container {
+  position: relative;
+  z-index: 4;
 }
 
 .characters__scene {
@@ -16,38 +17,60 @@
   inset: 0;
   pointer-events: none;
   z-index: 0;
-  .cube--1 {
-    top: 12%;
-    left: 6%;
-    width: 65px;
-    animation: float 14s ease-in-out infinite;
-  }
-
-  .cube--2 {
-    top: 28%;
-    right: 10%;
-    width: 48px;
-    animation: float 17s ease-in-out infinite;
-  }
-
-  .cube--3 {
-    bottom: 18%;
-    left: 12%;
-    width: 28px;
-    animation: float 15s ease-in-out infinite;
-  }
-
-  .cube--4 {
-    bottom: 12%;
-    right: 18%;
-    width: 82px;
-    animation: float 19s ease-in-out infinite;
-  }
 }
 
-.characters .container {
-  position: relative;
+.characters__background {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background: radial-gradient(
+    circle at center,
+    #16335b 0%,
+    #08101d 65%,
+    #040811 100%
+  );
+}
+
+.characters__skyline {
+  position: absolute;
+  inset: 0;
+  background-image: url("../assets/images/background.png");
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.characters__skyline::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 5%;
+  width: 350px;
+  aspect-ratio: 1;
+  transform: translateX(-50%);
+  border-radius: $radius-large;
+  filter: blur(50px);
+}
+
+.characters__cubes {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
   z-index: 2;
+}
+
+.characters__overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  background: linear-gradient(
+    to bottom,
+    rgba(8, 16, 29, 0.1),
+    rgba(8, 16, 29, 0.35),
+    rgba(8, 16, 29, 0.7),
+    rgba(8, 16, 29, 0.95)
+  );
 }
 
 .characters__header {
@@ -84,7 +107,7 @@
   padding: 2rem;
 }
 
-@keyframes float {
+@keyframes characterFloat {
   0% {
     transform: translateY(0);
   }
@@ -105,9 +128,8 @@
 .character-card img {
   max-height: 200px;
   width: auto;
-  animation: float 6s ease-in-out infinite;
+  animation: characterFloat 6s ease-in-out infinite;
   transition:
-    $transition-normal,
     transform $transition-normal,
     filter $transition-normal;
   filter: drop-shadow(0 0 25px rgba(0, 255, 255, 0.25));

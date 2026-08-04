@@ -90,7 +90,7 @@
       <section class="hero reveal">
         <div class="hero__scene">
           <div class="hero__background" data-speed="0.1"></div>
-          <div class="hero__skyline" data-speed="0.3" data-depth="2"></div>
+          <div class="hero__skyline" data-speed="-0.3" data-depth="2"></div>
           <div class="hero__cubes" data-speed="0.6">
             <div class="hero__parallax-layer" data-depth="8">
               <img
@@ -211,9 +211,55 @@
         </div>
       </section>
 
-      <!-- HERO CAROUSEL SECTION -->
+      <!-- CHARACTER CAROUSEL SECTION -->
       <section class="characters reveal" id="characters">
-        <div class="container">
+        <div class="characters__scene">
+          <div class="characters__background" data-speed="0.1"></div>
+          <div
+            class="characters__skyline"
+            data-speed="-0.15"
+            data-depth="2"
+          ></div>
+          <div class="characters__cubes" data-speed="0.6">
+            <div class="characters__parallax-layer" data-depth="8">
+              <img
+                class="cube cube--1"
+                src="assets/images/blue cube.svg"
+                alt="Blue Cube"
+              />
+            </div>
+            <div class="characters__parallax-layer" data-depth="4">
+              <img
+                class="cube cube--2"
+                src="assets/images/clear cube.svg"
+                alt="Clear Cube"
+              />
+            </div>
+            <div class="characters__parallax-layer" data-depth="6">
+              <img
+                class="cube cube--3"
+                src="assets/images/red cube.svg"
+                alt="Red Cube"
+              />
+            </div>
+            <div class="characters__parallax-layer" data-depth="3">
+              <img
+                class="cube cube--4"
+                src="assets/images/yellow cube.svg"
+                alt="Yellow Cube"
+              />
+            </div>
+            <div class="characters__parallax-layer" data-depth="7">
+              <img
+                class="cube cube--5"
+                src="assets/images/blue cube.svg"
+                alt="Blue Cube"
+              />
+            </div>
+          </div>
+          <div class="characters__overlay"></div>
+        </div>
+        <div class="characters__container">
           <div class="characters__header">
             <p class="section-label">Meet the Heroes</p>
 
@@ -264,32 +310,6 @@
           </div>
 
           <div class="carousel__dots" id="carouselDots"></div>
-        </div>
-        <div class="characters__scene">
-          <img
-            class="cube cube--1"
-            src="assets/images/blue cube.svg"
-            alt=""
-            aria-hidden="true"
-          />
-          <img
-            class="cube cube--2"
-            src="assets/images/red cube.svg"
-            alt=""
-            aria-hidden="true"
-          />
-          <img
-            class="cube cube--3"
-            src="assets/images/yellow cube.svg"
-            alt=""
-            aria-hidden="true"
-          />
-          <img
-            class="cube cube--4"
-            src="assets/images/clear cube.svg"
-            alt=""
-            aria-hidden="true"
-          />
         </div>
       </section>
 

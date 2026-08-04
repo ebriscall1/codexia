@@ -22,11 +22,6 @@ $border: rgba(255, 255, 255, 0.08);
 
 $container-width: 1200px;
 
-.container {
-  width: min($container-width, calc(100% - 2rem));
-  margin-inline: auto;
-}
-
 $section-spacing: clamp(4rem, 8vw, 8rem);
 
 $gap: clamp(1rem, 2vw, 2rem);
