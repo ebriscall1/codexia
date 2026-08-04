@@ -18,10 +18,9 @@
   gap: 1rem;
 }
 
-.footer a {
-  transition:
-    color $transition-fast,
-    opacity $transition-fast;
+.footer__nav a {
+  width: 100px;
+  height: auto;
 }
 
 .footer a:hover {
@@ -63,12 +62,12 @@
   display: grid;
   gap: 1rem;
   margin-top: 3rem;
-  text-align: center;
+  justify-items: center;
   font-size: 0.9rem;
   color: $text-muted;
 }
 
-@media (min-width: 880px) {
+@media (min-width: 1000px) {
   .footer__top {
     display: grid;
 

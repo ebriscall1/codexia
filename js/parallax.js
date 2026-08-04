@@ -1,25 +1,32 @@
 const parallaxLayers = document.querySelectorAll("[data-speed]");
 
 function updateParallax() {
-  const scrollY = window.scrollY;
-
   parallaxLayers.forEach((layer) => {
-    const speed = Number(layer.dataset.speed);
-    const parentSection = layer.closest("section");
+    const speed = parseFloat(layer.dataset.speed);
 
-    if (!parentSection) return;
+    const section = layer.closest("section");
+
+    if (!section) return;
 
     // Track exactly where the section's top boundary sits relative to the viewport window
-    const rect = parentSection.getBoundingClientRect();
+    const rect = section.getBoundingClientRect();
 
-    // Calculate the movement based on the section's position inside the window
-    const translateY = rect.top * speed;
-
-    // Apply the inline transform style directly to ensure no SCSS variable errors
-    layer.style.transform = `translateY(${translateY}px)`;
+    // Move the layer based on its section position
+    layer.style.transform = `translateY(${rect.top * speed}px)`;
   });
 }
 
-window.addEventListener("scroll", updateParallax);
+let ticking = false;
+
+window.addEventListener("scroll", () => {
+  if (!ticking) {
+    requestAnimationFrame(() => {
+      updateParallax();
+      ticking = false;
+    });
+
+    ticking = true;
+  }
+});
 
 updateParallax();
