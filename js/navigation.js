@@ -4,30 +4,28 @@ const navToggle = document.querySelector(".nav-toggle");
 const nav = document.querySelector(".nav");
 const navLinks = document.querySelectorAll(".nav a");
 
+const desktopBreakpoint = 1000;
+
 navToggle.addEventListener("click", () => {
   const isOpen = nav.classList.toggle("is-open");
 
-  navToggle.setAttribute("aria-expanded", isOpen);
+  navToggle.setAttribute("aria-expanded", String(isOpen));
   navToggle.innerHTML = isOpen ? "✕" : "☰";
 });
 
+function closeNavigation() {
+  nav.classList.remove("is-open");
+  navToggle.innerHTML = "☰";
+  navToggle.setAttribute("aria-expanded", "false");
+}
+
 navLinks.forEach((link) => {
-  link.addEventListener("click", () => {
-    nav.classList.remove("is-open");
-
-    navToggle.setAttribute("aria-expanded", "false");
-
-    navToggle.innerHTML = "☰";
-  });
+  link.addEventListener("click", closeNavigation);
 });
 
 window.addEventListener("resize", () => {
-  if (window.innerWidth >= 1000) {
-    nav.classList.remove("is-open");
-
-    navToggle.innerHTML = "☰";
-
-    navToggle.setAttribute("aria-expanded", false);
+  if (window.innerWidth >= desktopBreakpoint) {
+    closeNavigation();
   }
 });
 
@@ -35,7 +33,7 @@ window.addEventListener("resize", () => {
 const sections = document.querySelectorAll("section[id]");
 
 function updateActiveLink() {
-  let currentSection = "";
+  let currentSection;
 
   sections.forEach((section) => {
     const top = section.offsetTop - 120;

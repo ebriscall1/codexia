@@ -59,10 +59,11 @@
 .hero__skyline {
   position: absolute;
   inset: 0;
-  background-image: url("../assets/images/skyline.png");
-  background-position: center center;
+  background-image: url("../assets/images/skyline.webp");
+  background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
+  will-change: transform;
 }
 
 .hero__skyline::after {

@@ -532,10 +532,11 @@ a {
 .characters__skyline {
   position: absolute;
   inset: 0;
-  background-image: url("../assets/images/background.png");
-  background-position: center center;
+  background-image: url("../assets/images/background.webp");
+  background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
+  will-change: transform;
 }
 
 .characters__skyline::after {
@@ -1046,10 +1047,11 @@ a {
 .hero__skyline {
   position: absolute;
   inset: 0;
-  background-image: url("../assets/images/skyline.png");
-  background-position: center center;
+  background-image: url("../assets/images/skyline.webp");
+  background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
+  will-change: transform;
 }
 
 .hero__skyline::after {

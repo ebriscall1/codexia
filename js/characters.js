@@ -1,11 +1,14 @@
 let isAnimating = false;
 
+const previousButton = document.getElementById("prevHero");
+const nextButton = document.getElementById("nextHero");
+
 const heroes = [
   {
     name: "Vexea",
     trait: "Enchanter",
     ability: "Renew either 1 Spirit OR 1 Spell",
-    image: "assets/images/heroes/vexea.png",
+    image: "assets/images/heroes/vexea.webp",
     description: "An Enchanter of the resistance.",
   },
 
@@ -13,7 +16,7 @@ const heroes = [
     name: "Anron",
     trait: "Wizard",
     ability: "Renew either 1 Spirit OR 1 Spell",
-    image: "assets/images/heroes/anron.png",
+    image: "assets/images/heroes/anron.webp",
     description: "A Wizard capable of magical attacks.",
   },
 
@@ -21,7 +24,7 @@ const heroes = [
     name: "Rowan",
     trait: "Survivalist",
     ability: "Regain 7 Heart tiles",
-    image: "assets/images/heroes/rowan.png",
+    image: "assets/images/heroes/rowan.webp",
     description: "A Survivalist for the digital battlefield.",
   },
 
@@ -29,7 +32,7 @@ const heroes = [
     name: "Sakuro",
     trait: "Ninja",
     ability: "View and reorder top 3 Battle deck cards",
-    image: "assets/images/heroes/sakuro.png",
+    image: "assets/images/heroes/sakuro.webp",
     description: "A stealth Ninja avoiding attacks.",
   },
 
@@ -37,7 +40,7 @@ const heroes = [
     name: "Digit",
     trait: "Robot",
     ability: "Regain 3 Credit Coins",
-    image: "assets/images/heroes/digit.png",
+    image: "assets/images/heroes/digit.webp",
     description: "A Robot with Creative capabilities.",
   },
 
@@ -45,7 +48,7 @@ const heroes = [
     name: "Jasmine",
     trait: "Soldier",
     ability: "Renew either 2 Aerial Traps OR 1 Upgrade",
-    image: "assets/images/heroes/jasmine.png",
+    image: "assets/images/heroes/jasmine.webp",
     description: "A Soldier skilled in combat and strategy.",
   },
 
@@ -53,14 +56,14 @@ const heroes = [
     name: "Fury",
     trait: "Warrior",
     ability: "Renew either 2 Ground Traps OR 1 Upgrade",
-    image: "assets/images/heroes/fury.png",
+    image: "assets/images/heroes/fury.webp",
     description: "A strong Warrior fighting for justice.",
   },
   {
     name: "Maverick",
     trait: "Hunter",
     ability: "Renew either 2 Aquatic Traps OR 1 Upgrade",
-    image: "assets/images/heroes/maverick.png",
+    image: "assets/images/heroes/maverick.webp",
     description: "A Hunter with exceptional tracking skills.",
   },
 ];
@@ -82,9 +85,10 @@ heroes.forEach((hero, index) => {
   const dot = document.createElement("button");
   dot.classList.add("dot");
 
-  if (index === 0) {
-    dot.classList.add("active");
-  }
+  dot.classList.toggle(
+    "active",
+    index === currentHero
+);
   dot.setAttribute("aria-label", `View ${hero.name}`);
 
   dot.addEventListener("click", () => {
@@ -94,15 +98,28 @@ heroes.forEach((hero, index) => {
   dotsContainer.appendChild(dot);
 });
 
-let dots = document.querySelectorAll(".dot");
+const dots = document.querySelectorAll(".dot");
 
+// Preload Hero Images
+function preloadHeroImages() {
+  heroes.forEach((hero) => {
+    const img = new Image();
+    img.src = hero.image;
+  });
+}
+
+preloadHeroImages();
+
+// Display Hero
 function displayHero(index) {
-  function preloadHeroImages() {
-    heroes.forEach((hero) => {
-      const img = new Image();
-      img.src = hero.image;
-    });
-  }
+  /*const {
+      name,
+      trait,
+      ability,
+      description,
+      image
+  } = heroes[index]; */
+  
   const hero = heroes[index];
   image.src = hero.image;
   image.alt = hero.name;
@@ -123,27 +140,23 @@ function displayHero(index) {
 displayHero(currentHero);
 
 // Previous Button
-document.getElementById("prevHero").addEventListener("click", previousHero);
+previousButton.addEventListener("click", prevHero);
 
-function previousHero() {
-  currentHero--;
-
-  if (currentHero < 0) {
-    currentHero = heroes.length - 1;
-  }
+function prevHero() {
+  currentHero =
+      (currentHero - 1 + heroes.length) %
+      heroes.length;
 
   changeHero(currentHero);
 }
 
 // Next Button
-document.getElementById("nextHero").addEventListener("click", nextHero);
+nextButton.addEventListener("click", nextHero);
 
 function nextHero() {
-  currentHero++;
-
-  if (currentHero >= heroes.length) {
-    currentHero = 0;
-  }
+  currentHero =
+      (currentHero + 1) %
+      heroes.length;
 
   changeHero(currentHero);
 }
