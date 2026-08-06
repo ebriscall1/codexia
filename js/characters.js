@@ -83,18 +83,18 @@ let touchEndX = 0;
 
 heroes.forEach((hero, index) => {
   const dot = document.createElement("button");
+
   dot.classList.add("dot");
 
-  dot.classList.toggle(
-    "active",
-    index === currentHero
-);
+  dot.classList.toggle("active", index === currentHero);
+
   dot.setAttribute("aria-label", `View ${hero.name}`);
 
   dot.addEventListener("click", () => {
     currentHero = index;
     changeHero(currentHero);
   });
+
   dotsContainer.appendChild(dot);
 });
 
@@ -119,7 +119,7 @@ function displayHero(index) {
       description,
       image
   } = heroes[index]; */
-  
+
   const hero = heroes[index];
   image.src = hero.image;
   image.alt = hero.name;
@@ -130,22 +130,18 @@ function displayHero(index) {
 
   dots.forEach((dot) => {
     dot.classList.remove("active");
-    dot.setAttribute("aria-selected", "false");
   });
 
   dots[index].classList.add("active");
-  dots[index].setAttribute("aria-selected", "true");
 }
 
 displayHero(currentHero);
 
 // Previous Button
-previousButton.addEventListener("click", prevHero);
+previousButton.addEventListener("click", previousHero);
 
-function prevHero() {
-  currentHero =
-      (currentHero - 1 + heroes.length) %
-      heroes.length;
+function previousHero() {
+  currentHero = (currentHero - 1 + heroes.length) % heroes.length;
 
   changeHero(currentHero);
 }
@@ -154,9 +150,7 @@ function prevHero() {
 nextButton.addEventListener("click", nextHero);
 
 function nextHero() {
-  currentHero =
-      (currentHero + 1) %
-      heroes.length;
+  currentHero = (currentHero + 1) % heroes.length;
 
   changeHero(currentHero);
 }
