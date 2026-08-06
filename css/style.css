@@ -870,16 +870,22 @@ a {
 
 .footer__nav {
   display: grid;
-  gap: 1rem;
+  /*gap: 1rem;*/
 }
 
 .footer__nav a {
   width: 100px;
   height: auto;
+  margin: auto;
 }
 
 .footer a:hover {
   color: #00d7ff;
+}
+
+.footer__title {
+  display: flex;
+  align-items: center;
 }
 
 .email-wrapper {
@@ -932,7 +938,7 @@ a {
   .footer__nav {
     display: flex;
     justify-content: center;
-    gap: 2rem;
+    gap: 0.5rem;
   }
   .footer__bottom {
     display: flex;
